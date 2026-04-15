@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env.*.local
+venv/
+env/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model checkpoints
+output/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Data
+data/
+*.h5
+*.hdf5
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.vitest/
+
+# Production
+*.min.js
+*.min.css
+
+# Temporary
+*.tmp
+*.temp
+.cache/

@@ -1,0 +1,25 @@
+{
+  "data_dir": "./data",
+  "output_dir": "./weights",
+  "model_size": "small",
+  "img_size": 336,
+  "batch_size": 2,
+  "num_epochs": 5,
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "num_workers": 2,
+  "use_amp": false,
+  "use_wandb": false,
+  "save_interval": 2,
+  "num_gpus": 1,
+
+  "description": "Tiny config for CPU training - proves pipeline works",
+  "notes": [
+    "Small model (384 embed_dim, 12 layers)",
+    "Reduced image size (336x336 instead of 518x518, must be divisible by 14)",
+    "Small batch size (2)",
+    "Few epochs (5)",
+    "No mixed precision (CPU doesn't support it)",
+    "Generates synthetic data automatically if no real data exists"
+  ]
+}
